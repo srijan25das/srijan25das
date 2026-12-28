@@ -1,15 +1,4 @@
-
-
-<!--
-**srijan25das/srijan25das** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...# 💫 About Me:
+# 💫 About Me:
 Hi there, I'm Srijan 👋<br><br>🎓 2nd-year engineering student at Institute of Engineering & Management (IEM), Kolkata, passionate about building software and exploring how things work under the hood.<br><br>- 🔭 Currently working on: Leveling up my problem-solving skills by practicing DSA in C++.<br>- 💻 Languages & Tech: C, C++, Python<br>- 🌱 Exploring: Web Development & Software Development<br>- ⚡ When I'm not coding: You'll probably find me playing games or reading manga.<br><br>Feel free to check out my repositories or reach out to connect!
 
 
